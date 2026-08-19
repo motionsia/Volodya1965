@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "key": "admission",
+      "ru": "Поступление",
+      "en": "Admission"
+    },
+    {
+      "key": "documents",
+      "ru": "Документы и тексты",
+      "en": "Documents and writing"
+    },
+    {
+      "key": "academic",
+      "ru": "Экзамены и подготовка",
+      "en": "Exams and preparation"
+    },
+    {
+      "key": "relocation",
+      "ru": "Виза и переезд",
+      "en": "Visa and relocation"
+    },
+    {
+      "key": "career",
+      "ru": "Карьера",
+      "en": "Career"
+    },
+    {
+      "key": "tours",
+      "ru": "Туры",
+      "en": "Tours"
+    }
+  ]
+}

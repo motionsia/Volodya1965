@@ -1,0 +1,52 @@
+{
+  "items": [
+    {
+      "title_ru": "Знакомство",
+      "title_en": "Getting to know you",
+      "text_ru": "Изучаем ситуацию, документы, цели, бюджет и предполагаемый срок поступления.",
+      "text_en": "We look at your situation, documents, goals, budget and intended intake."
+    },
+    {
+      "title_ru": "Стратегия",
+      "title_en": "Strategy",
+      "text_ru": "Определяем подходящие страны, учебные заведения, программы и сценарии поступления.",
+      "text_en": "We define suitable countries, institutions, programmes and admission scenarios."
+    },
+    {
+      "title_ru": "Подготовка",
+      "title_en": "Preparation",
+      "text_ru": "Собираем документы, готовим мотивационные материалы, рекомендации и резюме.",
+      "text_en": "We collect documents and prepare motivation materials, references and the CV."
+    },
+    {
+      "title_ru": "Подача заявок",
+      "title_en": "Applications",
+      "text_ru": "Заполняем заявки, загружаем документы и соблюдаем дедлайны.",
+      "text_en": "We complete applications, upload documents and keep to deadlines."
+    },
+    {
+      "title_ru": "Коммуникация",
+      "title_en": "Communication",
+      "text_ru": "Ведём переписку с университетами и школами, отвечаем на дополнительные запросы.",
+      "text_en": "We correspond with universities and schools and answer follow-up requests."
+    },
+    {
+      "title_ru": "Приглашения",
+      "title_en": "Offers",
+      "text_ru": "Разбираем полученные предложения и выбираем оптимальное.",
+      "text_en": "We review the offers received and choose the best one."
+    },
+    {
+      "title_ru": "Виза и переезд",
+      "title_en": "Visa and relocation",
+      "text_ru": "Готовим визу, жильё, переезд и начало обучения.",
+      "text_en": "We prepare the visa, accommodation, the move and the start of term."
+    },
+    {
+      "title_ru": "Поддержка",
+      "title_en": "Support",
+      "text_ru": "Адаптация, бытовые вопросы и карьерное сопровождение после поступления.",
+      "text_en": "Settling in, practical matters and career support after admission."
+    }
+  ]
+}

@@ -1,0 +1,599 @@
+{
+  "hero": {
+    "eyebrow": {
+      "ru": "Study Voyage · образование за рубежом",
+      "en": "Study Voyage · education abroad"
+    },
+    "h1a": {
+      "ru": "ОБРАЗОВАНИЕ",
+      "en": "EDUCATION"
+    },
+    "h1b": {
+      "ru": "БЕЗ ГРАНИЦ",
+      "en": "WITHOUT BORDERS"
+    },
+    "sub": {
+      "ru": "Поступление в ведущие университеты и школы Великобритании, Европы и США",
+      "en": "Admission to leading universities and schools in the UK, Europe and the United States"
+    },
+    "choose": {
+      "ru": "Выберите направление",
+      "en": "Choose a destination"
+    },
+    "cta1": {
+      "ru": "Оценить шансы",
+      "en": "Assess my chances"
+    },
+    "cta2": {
+      "ru": "Наши услуги",
+      "en": "Our services"
+    },
+    "hint": {
+      "ru": "Выберите направление, чтобы увидеть программы",
+      "en": "Choose a destination to see the programmes"
+    }
+  },
+  "hero_destinations": {
+    "ru": [
+      {
+        "key": "uk",
+        "label": "ВЕЛИКОБРИТАНИЯ",
+        "title": "Великобритания",
+        "links": [
+          {
+            "name": "Университеты",
+            "href": "universities/"
+          },
+          {
+            "name": "Школы",
+            "href": "schools/"
+          },
+          {
+            "name": "Клиринг",
+            "href": "services/clearing/"
+          },
+          {
+            "name": "Другие услуги",
+            "href": "services/"
+          }
+        ]
+      },
+      {
+        "key": "eu",
+        "label": "ЕВРОПА",
+        "title": "Европа",
+        "links": [
+          {
+            "name": "Университеты",
+            "href": "europe/universities/"
+          },
+          {
+            "name": "Школы",
+            "href": "europe/schools/"
+          },
+          {
+            "name": "Другие услуги",
+            "href": "services/"
+          }
+        ]
+      },
+      {
+        "key": "us",
+        "label": "США",
+        "title": "США",
+        "links": [
+          {
+            "name": "Университеты",
+            "href": "usa/universities/"
+          },
+          {
+            "name": "Школы",
+            "href": "usa/schools/"
+          },
+          {
+            "name": "Другие услуги",
+            "href": "services/"
+          }
+        ]
+      }
+    ],
+    "en": [
+      {
+        "key": "uk",
+        "label": "UNITED KINGDOM",
+        "title": "United Kingdom",
+        "links": [
+          {
+            "name": "Universities",
+            "href": "universities/"
+          },
+          {
+            "name": "Schools",
+            "href": "schools/"
+          },
+          {
+            "name": "Clearing",
+            "href": "services/clearing/"
+          },
+          {
+            "name": "Other services",
+            "href": "services/"
+          }
+        ]
+      },
+      {
+        "key": "eu",
+        "label": "EUROPE",
+        "title": "Europe",
+        "links": [
+          {
+            "name": "Universities",
+            "href": "europe/universities/"
+          },
+          {
+            "name": "Schools",
+            "href": "europe/schools/"
+          },
+          {
+            "name": "Other services",
+            "href": "services/"
+          }
+        ]
+      },
+      {
+        "key": "us",
+        "label": "UNITED STATES",
+        "title": "United States",
+        "links": [
+          {
+            "name": "Universities",
+            "href": "usa/universities/"
+          },
+          {
+            "name": "Schools",
+            "href": "usa/schools/"
+          },
+          {
+            "name": "Other services",
+            "href": "services/"
+          }
+        ]
+      }
+    ]
+  },
+  "about": {
+    "advantages": [
+      {
+        "no": "01",
+        "title": {
+          "ru": "AI-база",
+          "en": "AI database"
+        },
+        "figure": "100%",
+        "caption": {
+          "ru": "учреждений в анализе",
+          "en": "of institutions analysed"
+        },
+        "text": {
+          "ru": "Система разбирает все школы и университеты направления, а не короткий список партнёров. Подходящий вариант не теряется потому, что о нём не вспомнили.",
+          "en": "Our system works through every school and university in a destination rather than a short partner list. A suitable option is never missed because nobody thought of it."
+        }
+      },
+      {
+        "no": "02",
+        "title": {
+          "ru": "Знание системы",
+          "en": "Knowing the system"
+        },
+        "figure": "11",
+        "caption": {
+          "ru": "лет внутри системы",
+          "en": "years inside the system"
+        },
+        "text": {
+          "ru": "Вступительные кампании, стипендии, сроки и требования меняются каждый год, и почти ничего из этого не написано в открытых источниках.",
+          "en": "Admission cycles, scholarships, deadlines and requirements change every year, and almost none of it is written down publicly."
+        }
+      },
+      {
+        "no": "03",
+        "title": {
+          "ru": "Мы на месте",
+          "en": "We are there"
+        },
+        "figure": "24/7",
+        "caption": {
+          "ru": "связь с куратором",
+          "en": "access to your mentor"
+        },
+        "text": {
+          "ru": "Команда находится в Великобритании и Европе. Вопросы решаются на месте — от банковского счёта до разговора со школой.",
+          "en": "The team is in the United Kingdom and Europe. Matters are settled on the ground, from a bank account to a conversation with the school."
+        }
+      },
+      {
+        "no": "04",
+        "title": {
+          "ru": "Личный опыт",
+          "en": "First-hand experience"
+        },
+        "figure": "8",
+        "caption": {
+          "ru": "школ и университетов команды",
+          "en": "schools and universities behind the team"
+        },
+        "text": {
+          "ru": "С клиентами работают выпускники Harrow, Millfield, Winchester, Warwick, Imperial и LSE. Они проходили этот путь сами.",
+          "en": "Clients work with graduates of Harrow, Millfield, Winchester, Warwick, Imperial and LSE. They went through this themselves."
+        }
+      },
+      {
+        "no": "05",
+        "title": {
+          "ru": "Экономия на расходах",
+          "en": "Saving on costs"
+        },
+        "figure": "£5–20k",
+        "caption": {
+          "ru": "ежегодно на быту",
+          "en": "a year on living costs"
+        },
+        "text": {
+          "ru": "Жильё, банк, транспорт, страховка, связь. Тот, кто живёт здесь, знает, где переплата неизбежна, а где нет.",
+          "en": "Housing, banking, transport, insurance, phone. Someone who lives here knows where the overpaying is unavoidable and where it is not."
+        }
+      },
+      {
+        "no": "06",
+        "title": {
+          "ru": "Без партнёрского уклона",
+          "en": "No partner bias"
+        },
+        "figure": "0",
+        "caption": {
+          "ru": "обязательных партнёров",
+          "en": "obligatory partners"
+        },
+        "text": {
+          "ru": "Если подходящий вариант не приносит нам комиссии, он всё равно попадёт в список. Иначе подбор теряет смысл.",
+          "en": "If a suitable option brings us no commission, it still goes on the list. Otherwise the selection is meaningless."
+        }
+      }
+    ],
+    "founder": {
+      "photo": "/assets/img/founder.jpg",
+      "kicker": {
+        "ru": "Основатель Study Voyage",
+        "en": "Founder of Study Voyage"
+      },
+      "name": {
+        "ru": "Олег Внуков",
+        "en": "Oleg Vnukov"
+      },
+      "text": {
+        "ru": "Олег прошёл международное образование сам: Millfield School, затем DLD College London на полной стипендии и University College London — тоже на полной стипендии.\n\nПосле университета работал в международных финансах: хедж-фонд в Великобритании, инвестиционный банк в США, бутиковый инвестбанк в Европе. Занимается венчурными инвестициями и частными активами.\n\nStudy Voyage он основал в 21 год — чтобы помогать не просто поступить, а принимать верные решения на всём пути: выбрать сильное учреждение, получить максимальную стипендию и заранее понимать, как образование связано с карьерой и жизнью за границей.",
+        "en": "Oleg went through international education himself: Millfield School, then DLD College London on a full scholarship and University College London — also on a full scholarship.\n\nAfter university he worked in international finance: a hedge fund in the United Kingdom, an investment bank in the United States and a boutique investment bank in Europe. He also invests in venture and private assets.\n\nHe founded Study Voyage at 21 — to help people not simply get in, but make the right decisions along the whole route: choose a strong institution, secure the largest possible scholarship and understand early how education connects to a career and a life abroad."
+      },
+      "credentials": [
+        {
+          "title": {
+            "ru": "Millfield School",
+            "en": "Millfield School"
+          },
+          "note": {
+            "ru": "Великобритания",
+            "en": "United Kingdom"
+          }
+        },
+        {
+          "title": {
+            "ru": "DLD College London",
+            "en": "DLD College London"
+          },
+          "note": {
+            "ru": "полная стипендия",
+            "en": "full scholarship"
+          }
+        },
+        {
+          "title": {
+            "ru": "University College London",
+            "en": "University College London"
+          },
+          "note": {
+            "ru": "полная стипендия",
+            "en": "full scholarship"
+          }
+        },
+        {
+          "title": {
+            "ru": "Хедж-фонд · Великобритания",
+            "en": "Hedge fund · United Kingdom"
+          },
+          "note": {
+            "ru": "",
+            "en": ""
+          }
+        },
+        {
+          "title": {
+            "ru": "Инвестиционный банк · США",
+            "en": "Investment bank · United States"
+          },
+          "note": {
+            "ru": "",
+            "en": ""
+          }
+        },
+        {
+          "title": {
+            "ru": "Бутиковый инвестбанк · Европа",
+            "en": "Boutique investment bank · Europe"
+          },
+          "note": {
+            "ru": "",
+            "en": ""
+          }
+        }
+      ]
+    },
+    "team_wall": {
+      "kicker": {
+        "ru": "Команда",
+        "en": "The team"
+      },
+      "title": {
+        "ru": "Где училась наша команда",
+        "en": "Where our team studied"
+      },
+      "text": {
+        "ru": "Кураторы Study Voyage — выпускники британских школ и университетов. Это и есть основное отличие: систему объясняет тот, кто прошёл её сам.",
+        "en": "Study Voyage mentors are graduates of British schools and universities. That is the difference: the system is explained by people who went through it."
+      }
+    },
+    "intro": {
+      "title": {
+        "ru": "Study Voyage — это воплощение собственного опыта",
+        "en": "Study Voyage is built on our own experience"
+      },
+      "text": {
+        "ru": "Это не просто образовательное агентство. Компанию основали люди, которые сами прошли международное образование — от школы до университета — и построили карьеру за рубежом.",
+        "en": "This is not just an education agency. It was founded by people who went through international education themselves, from school to university, and built careers abroad."
+      }
+    },
+    "method": {
+      "kicker": {
+        "ru": "Методология",
+        "en": "Method"
+      },
+      "title": {
+        "ru": "Как мы принимаем решения",
+        "en": "How we make decisions"
+      },
+      "p1": {
+        "ru": "Мы начинаем не с университета, а с профиля: академические результаты, бюджет, язык, сроки и цель после выпуска. Список учреждений появляется в конце анализа, а не в начале разговора, и всегда разделён по вероятности поступления.",
+        "en": "We start with the profile rather than the university: academic results, budget, language, timing and the goal after graduation. The list of institutions appears at the end of the analysis, not at the start of the conversation."
+      },
+      "p2": {
+        "ru": "Подбор не ограничен партнёрскими учреждениями. Если подходящий вариант не приносит нам комиссии — он всё равно попадёт в список.",
+        "en": "Selection is not limited to partner institutions. If a suitable option brings us no commission, it still goes on the list."
+      }
+    },
+    "seo": {
+      "title": {
+        "ru": "О нас — Study Voyage",
+        "en": "About — Study Voyage"
+      },
+      "description": {
+        "ru": "Основатель, команда и подход Study Voyage",
+        "en": "The founder, the team and the approach behind Study Voyage"
+      }
+    }
+  },
+  "services": {
+    "title": {
+      "ru": "Всё, что нужно между решением и первым днём учёбы",
+      "en": "Everything between the decision and the first day of term"
+    },
+    "lead": {
+      "ru": "Можно передать нам весь процесс целиком — или взять только ту часть, где нужна помощь.",
+      "en": "Hand the whole process over to us — or take only the part where you need help."
+    },
+    "full": {
+      "kicker": {
+        "ru": "Полное сопровождение",
+        "en": "End-to-end support"
+      },
+      "text": {
+        "ru": "От выбора стратегии и учебных заведений до подготовки документов, подачи заявок и получения оффера — мы можем взять весь процесс поступления на себя.",
+        "en": "From choosing the strategy and the institutions to preparing documents, submitting applications and securing the offer — we can take the whole admission process on."
+      }
+    },
+    "individual": {
+      "ru": "Отдельные услуги",
+      "en": "Individual services"
+    },
+    "seo": {
+      "title": {
+        "ru": "Услуги — Study Voyage",
+        "en": "Services — Study Voyage"
+      },
+      "description": {
+        "ru": "Полное сопровождение поступления",
+        "en": "Full admission support"
+      }
+    }
+  },
+  "seo": {
+    "home": {
+      "title": {
+        "ru": "",
+        "en": ""
+      },
+      "description": {
+        "ru": "",
+        "en": ""
+      }
+    },
+    "destinations": {
+      "title": {
+        "ru": "",
+        "en": ""
+      },
+      "description": {
+        "ru": "",
+        "en": ""
+      }
+    },
+    "universities": {
+      "title": {
+        "ru": "",
+        "en": ""
+      },
+      "description": {
+        "ru": "",
+        "en": ""
+      }
+    },
+    "schools": {
+      "title": {
+        "ru": "",
+        "en": ""
+      },
+      "description": {
+        "ru": "",
+        "en": ""
+      }
+    },
+    "europe/universities": {
+      "title": {
+        "ru": "",
+        "en": ""
+      },
+      "description": {
+        "ru": "",
+        "en": ""
+      }
+    },
+    "europe/schools": {
+      "title": {
+        "ru": "",
+        "en": ""
+      },
+      "description": {
+        "ru": "",
+        "en": ""
+      }
+    },
+    "usa/universities": {
+      "title": {
+        "ru": "",
+        "en": ""
+      },
+      "description": {
+        "ru": "",
+        "en": ""
+      }
+    },
+    "usa/schools": {
+      "title": {
+        "ru": "",
+        "en": ""
+      },
+      "description": {
+        "ru": "",
+        "en": ""
+      }
+    },
+    "services": {
+      "title": {
+        "ru": "",
+        "en": ""
+      },
+      "description": {
+        "ru": "",
+        "en": ""
+      }
+    },
+    "about": {
+      "title": {
+        "ru": "",
+        "en": ""
+      },
+      "description": {
+        "ru": "",
+        "en": ""
+      }
+    },
+    "contacts": {
+      "title": {
+        "ru": "",
+        "en": ""
+      },
+      "description": {
+        "ru": "",
+        "en": ""
+      }
+    },
+    "cases": {
+      "title": {
+        "ru": "",
+        "en": ""
+      },
+      "description": {
+        "ru": "",
+        "en": ""
+      }
+    },
+    "courses": {
+      "title": {
+        "ru": "",
+        "en": ""
+      },
+      "description": {
+        "ru": "",
+        "en": ""
+      }
+    },
+    "assessment": {
+      "title": {
+        "ru": "",
+        "en": ""
+      },
+      "description": {
+        "ru": "",
+        "en": ""
+      }
+    },
+    "pathway": {
+      "title": {
+        "ru": "",
+        "en": ""
+      },
+      "description": {
+        "ru": "",
+        "en": ""
+      }
+    },
+    "summer-programmes": {
+      "title": {
+        "ru": "",
+        "en": ""
+      },
+      "description": {
+        "ru": "",
+        "en": ""
+      }
+    },
+    "courses/poland-admissions": {
+      "title": {
+        "ru": "",
+        "en": ""
+      },
+      "description": {
+        "ru": "",
+        "en": ""
+      }
+    }
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "items": [
+    {
+      "title_ru": "Цель",
+      "title_en": "Goal",
+      "fields": [
+        [
+          "country",
+          "Желаемая страна обучения",
+          "Preferred country of study",
+          "select",
+          [
+            "Великобритания",
+            "Европа",
+            "США",
+            "Ещё не решил"
+          ],
+          [
+            "United Kingdom",
+            "Europe",
+            "United States",
+            "Not decided yet"
+          ]
+        ],
+        [
+          "institution",
+          "Университет или школа",
+          "University or school",
+          "text",
+          null,
+          null
+        ],
+        [
+          "level",
+          "Желаемый уровень обучения",
+          "Level of study",
+          "select",
+          [
+            "Школа",
+            "Foundation",
+            "Бакалавриат",
+            "Магистратура",
+            "MBA",
+            "PhD",
+            "Летняя программа"
+          ],
+          [
+            "School",
+            "Foundation",
+            "Bachelor's",
+            "Master's",
+            "MBA",
+            "PhD",
+            "Summer programme"
+          ]
+        ],
+        [
+          "subject",
+          "Желаемая специальность",
+          "Preferred subject",
+          "text",
+          null,
+          null
+        ],
+        [
+          "year",
+          "Предполагаемый год поступления",
+          "Intended year of entry",
+          "select",
+          [
+            "2026",
+            "2027",
+            "2028",
+            "Позже"
+          ],
+          [
+            "2026",
+            "2027",
+            "2028",
+            "Later"
+          ]
+        ]
+      ]
+    },
+    {
+      "title_ru": "Контакт",
+      "title_en": "Contact",
+      "lead_ru": "Чтобы мы могли вернуться с оценкой — остальные шаги можно пропустить.",
+      "lead_en": "So we can come back to you — the remaining steps are optional.",
+      "fields": [
+        [
+          "name",
+          "Имя",
+          "Name",
+          "text",
+          null,
+          null
+        ],
+        [
+          "age",
+          "Возраст",
+          "Age",
+          "text",
+          null,
+          null
+        ],
+        [
+          "residence",
+          "Страна проживания",
+          "Country of residence",
+          "text",
+          null,
+          null
+        ],
+        [
+          "contact",
+          "Телефон, email или @username",
+          "Phone, email or @username",
+          "text",
+          null,
+          null
+        ],
+        [
+          "method",
+          "Предпочтительный способ связи",
+          "Preferred way to reach you",
+          "radio",
+          [
+            "WhatsApp",
+            "Telegram",
+            "Email"
+          ],
+          [
+            "WhatsApp",
+            "Telegram",
+            "Email"
+          ]
+        ]
+      ]
+    },
+    {
+      "title_ru": "Академический профиль",
+      "title_en": "Academic profile",
+      "fields": [
+        [
+          "school",
+          "Текущая школа или университет",
+          "Current school or university",
+          "text",
+          null,
+          null
+        ],
+        [
+          "gpa",
+          "Средний балл или GPA",
+          "Average grade or GPA",
+          "text",
+          null,
+          null
+        ],
+        [
+          "quals",
+          "Результаты GCSE, IGCSE, A-level, IB или других квалификаций",
+          "GCSE, IGCSE, A-level, IB or other results",
+          "textarea",
+          null,
+          null
+        ]
+      ]
+    },
+    {
+      "title_ru": "Английский",
+      "title_en": "English",
+      "fields": [
+        [
+          "english",
+          "IELTS, TOEFL или другой результат",
+          "IELTS, TOEFL or other result",
+          "text",
+          null,
+          null
+        ]
+      ]
+    },
+    {
+      "title_ru": "Бюджет",
+      "title_en": "Budget",
+      "fields": [
+        [
+          "budget",
+          "Ориентировочный бюджет в год",
+          "Approximate annual budget",
+          "select",
+          [
+            "До £15 000",
+            "£15 000 – £30 000",
+            "£30 000 – £50 000",
+            "Более £50 000",
+            "Ещё не определён"
+          ],
+          [
+            "Up to £15,000",
+            "£15,000 – £30,000",
+            "£30,000 – £50,000",
+            "Over £50,000",
+            "Not decided yet"
+          ]
+        ],
+        [
+          "scholarship",
+          "Нужна ли стипендия",
+          "Do you need a scholarship",
+          "radio",
+          [
+            "Да",
+            "Возможно",
+            "Нет"
+          ],
+          [
+            "Yes",
+            "Maybe",
+            "No"
+          ]
+        ]
+      ]
+    }
+  ]
+}

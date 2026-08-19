@@ -1,0 +1,286 @@
+{
+  "items": [
+    {
+      "slug": "uk",
+      "key": "uk",
+      "ru": "Великобритания",
+      "en": "United Kingdom",
+      "lead_ru": "Поступление в британские школы и университеты, подготовка документов, UCAS, Clearing, визовое сопровождение, переезд и поддержка на месте.",
+      "lead_en": "Admission to British schools and universities, document preparation, UCAS, Clearing, visa support, relocation and on-the-ground help.",
+      "cats_ru": [
+        "Университеты",
+        "Школы",
+        "Школы-пансионы",
+        "Foundation",
+        "Бакалавриат",
+        "Магистратура",
+        "MBA",
+        "PhD",
+        "Летние программы",
+        "Clearing",
+        "Подготовка к экзаменам",
+        "Визы и переезд"
+      ],
+      "cats_en": [
+        "Universities",
+        "Schools",
+        "Boarding schools",
+        "Foundation",
+        "Bachelor's",
+        "Master's",
+        "MBA",
+        "PhD",
+        "Summer programmes",
+        "Clearing",
+        "Exam preparation",
+        "Visas and relocation"
+      ],
+      "menu_ru": [
+        "Университеты",
+        "Школы",
+        "Foundation",
+        "Clearing",
+        "Летние программы",
+        "Все услуги"
+      ],
+      "menu_en": [
+        "Universities",
+        "Schools",
+        "Foundation",
+        "Clearing",
+        "Summer programmes",
+        "All services"
+      ],
+      "explain_ru": [
+        [
+          "Кому подходит британское образование",
+          "Британская система ценит раннюю специализацию: со школы ученик выбирает несколько предметов и изучает их глубоко. Это подходит тем, кто уже понимает направление, и тем, кто хочет получить степень за три года вместо четырёх."
+        ],
+        [
+          "Школа, Foundation или прямое поступление",
+          "Три разных сценария. Школа с A Level или IB даёт самый широкий выбор университетов. Foundation — программа-мост для тех, чей аттестат не соответствует британским требованиям. Прямое поступление возможно при подходящей квалификации."
+        ],
+        [
+          "Как работает UCAS",
+          "Единая система подачи: одна заявка, до пяти программ, одно Personal Statement. Даты подачи различаются для медицины, Оксфорда и Кембриджа. Университеты отвечают предложениями с условиями или без них."
+        ],
+        [
+          "Conditional и unconditional offer",
+          "Условное предложение требует определённых результатов экзаменов. Безусловное подтверждает место сразу. Мы работаем со всеми полученными предложениями и помогаем выбрать основное и запасное."
+        ],
+        [
+          "Что такое Clearing",
+          "Механизм добора после публикации результатов. Работает несколько недель, решения принимаются за часы. Мы связываемся с университетами напрямую и ведём переговоры о месте."
+        ]
+      ],
+      "explain_en": [
+        [
+          "Who British education suits",
+          "The British system rewards early specialisation: from school a student picks a few subjects and studies them in depth. It suits those who already know their direction, and those who want a degree in three years rather than four."
+        ],
+        [
+          "School, Foundation or direct entry",
+          "Three different routes. A school with A Levels or the IB gives the widest choice of universities. Foundation is a bridging year for those whose school certificate does not meet British requirements. Direct entry is possible with a suitable qualification."
+        ],
+        [
+          "How UCAS works",
+          "A single application system: one form, up to five programmes, one Personal Statement. Deadlines differ for medicine, Oxford and Cambridge."
+        ],
+        [
+          "Conditional and unconditional offers",
+          "A conditional offer requires specific exam results. An unconditional one confirms the place outright. We work with every offer received and help choose a firm and an insurance choice."
+        ],
+        [
+          "What Clearing is",
+          "The system for filling remaining places after results are published. It runs for a few weeks and decisions are made within hours. We contact universities directly."
+        ]
+      ]
+    },
+    {
+      "slug": "europe",
+      "key": "europe",
+      "ru": "Европа",
+      "en": "Europe",
+      "lead_ru": "Подбор англоязычных программ, поступление в европейские университеты и школы, работа со стипендиями и полное сопровождение подачи заявок.",
+      "lead_en": "Finding English-taught programmes, admission to European universities and schools, scholarships and full application support.",
+      "cats_ru": [
+        "Университеты",
+        "Международные школы",
+        "Бакалавриат",
+        "Магистратура",
+        "MBA",
+        "PhD",
+        "Foundation и pathway",
+        "Англоязычные программы",
+        "Летние программы",
+        "Стипендии и гранты",
+        "Обучение в Польше",
+        "Курс по Польше"
+      ],
+      "cats_en": [
+        "Universities",
+        "International schools",
+        "Bachelor's",
+        "Master's",
+        "MBA",
+        "PhD",
+        "Foundation and pathway",
+        "English-taught programmes",
+        "Summer programmes",
+        "Scholarships and grants",
+        "Study in Poland",
+        "Poland course"
+      ],
+      "menu_ru": [
+        "Университеты",
+        "Школы",
+        "Англоязычные программы",
+        "Польша",
+        "Стипендии",
+        "Летние программы",
+        "Все услуги"
+      ],
+      "menu_en": [
+        "Universities",
+        "Schools",
+        "English-taught",
+        "Poland",
+        "Scholarships",
+        "Summer programmes",
+        "All services"
+      ],
+      "explain_ru": [
+        [
+          "Как подобрать страну",
+          "Европа — не одна система, а два десятка разных. Отличаются стоимость, язык преподавания, длительность программ, требования к аттестату и правила пребывания после выпуска. Выбор начинается со специальности и бюджета, а не со страны."
+        ],
+        [
+          "Как найти полностью англоязычную программу",
+          "Англоязычных программ в Европе тысячи, но у части из них язык заявлен, а фактически часть курсов идёт на местном языке. Проверяем структуру программы, а не только описание."
+        ],
+        [
+          "Стоимость обучения и проживания",
+          "В ряде стран обучение дешевле британского в разы, но разница в стоимости жизни между столицей и небольшим городом может оказаться больше разницы в цене обучения."
+        ],
+        [
+          "Мотивационное письмо и экзамены",
+          "Требования различаются сильно: где-то достаточно аттестата, где-то нужны вступительные экзамены, портфолио или интервью. Календарь подачи строится под каждую страну отдельно."
+        ]
+      ],
+      "explain_en": [
+        [
+          "How to choose a country",
+          "Europe is not one system but twenty different ones. Cost, language of instruction, programme length, entry requirements and post-study rules all differ. The choice starts with the subject and the budget, not the country."
+        ],
+        [
+          "Finding a fully English-taught programme",
+          "There are thousands of English-taught programmes in Europe, but in some the language is declared while part of the teaching happens in the local language. We check the structure, not just the description."
+        ],
+        [
+          "Tuition and living costs",
+          "In several countries tuition is a fraction of British fees, but the difference in living costs between a capital and a smaller city can exceed the difference in tuition."
+        ],
+        [
+          "Motivation letters and entrance exams",
+          "Requirements vary widely: a school certificate may be enough, or entrance exams, a portfolio or an interview may be required."
+        ]
+      ]
+    },
+    {
+      "slug": "usa",
+      "key": "usa",
+      "ru": "США",
+      "en": "United States",
+      "lead_ru": "Поступление в американские университеты и школы, разработка портфеля заявок, подготовка эссе, работа со стипендиями, financial aid и грантами.",
+      "lead_en": "Admission to American universities and schools, building an application portfolio, essays, scholarships and financial aid.",
+      "cats_ru": [
+        "Университеты",
+        "Colleges",
+        "Boarding schools",
+        "Частные школы",
+        "Community colleges",
+        "Transfer pathways",
+        "Бакалавриат",
+        "Магистратура",
+        "MBA",
+        "PhD",
+        "Летние программы",
+        "Стипендии",
+        "Financial aid",
+        "Эссе",
+        "Подготовка к интервью"
+      ],
+      "cats_en": [
+        "Universities",
+        "Colleges",
+        "Boarding schools",
+        "Private schools",
+        "Community colleges",
+        "Transfer pathways",
+        "Bachelor's",
+        "Master's",
+        "MBA",
+        "PhD",
+        "Summer programmes",
+        "Scholarships",
+        "Financial aid",
+        "Essays",
+        "Interview preparation"
+      ],
+      "menu_ru": [
+        "Университеты",
+        "Boarding schools",
+        "Бакалавриат",
+        "Магистратура",
+        "Scholarships и Financial Aid",
+        "Подготовка эссе",
+        "Все услуги"
+      ],
+      "menu_en": [
+        "Universities",
+        "Boarding schools",
+        "Bachelor's",
+        "Master's",
+        "Scholarships and Financial Aid",
+        "Essays",
+        "All services"
+      ],
+      "explain_ru": [
+        [
+          "Чем американская система отличается от британской",
+          "В США первые два года обучения общие: специализация выбирается позже. Оценивается не только академический результат, но и внеакадемический профиль — проекты, спорт, волонтёрство, лидерство."
+        ],
+        [
+          "Reach, target и safety",
+          "Портфель заявок собирается из трёх групп: университеты, где шансы невысоки, но результат ценен; те, где профиль соответствует среднему принятому; и те, где поступление почти гарантировано. Стратегия вокруг одного университета не работает."
+        ],
+        [
+          "Common Application и supplemental questions",
+          "Одна общая заявка плюс дополнительные вопросы каждого университета. Именно дополнительные эссе отличают заявки друг от друга, и именно они требуют больше всего работы."
+        ],
+        [
+          "Финансирование",
+          "Merit-based стипендии зависят от результатов, need-based aid — от финансового положения семьи. Для международных студентов набор доступных вариантов у каждого университета свой, и его нужно проверять до подачи."
+        ]
+      ],
+      "explain_en": [
+        [
+          "How the American system differs",
+          "In the US the first two years are general and specialisation comes later. Beyond grades, the extracurricular profile matters: projects, sport, volunteering, leadership."
+        ],
+        [
+          "Reach, target and safety",
+          "An application portfolio is built from three groups: universities where the odds are long but the prize is worth it; those matching the profile; and those where admission is near certain. A strategy built around one university does not work."
+        ],
+        [
+          "Common Application and supplemental questions",
+          "One shared application plus each university's own questions. The supplemental essays are what differentiate applications, and they take the most work."
+        ],
+        [
+          "Funding",
+          "Merit-based scholarships depend on results, need-based aid on family finances. The options open to international students differ by university and must be checked before applying."
+        ]
+      ]
+    }
+  ]
+}

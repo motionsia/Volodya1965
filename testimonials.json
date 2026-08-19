@@ -1,0 +1,53 @@
+{
+  "items": [
+    {
+      "name": "Maria Golovanova",
+      "place": "London, UK",
+      "institution": "London School of Economics",
+      "text_ru": "Помогли пройти весь путь поступления — от экзаменов до визы — на программу Politics & Philosophy.",
+      "text_en": "They guided me through the whole admission process, from exams to the visa, for the Politics & Philosophy course."
+    },
+    {
+      "name": "Nikita Simonov",
+      "place": "London, UK",
+      "institution": "King's College London",
+      "text_ru": "Помогли выстроить мотивационное письмо, с которым поступление в университет в центре Лондона прошло спокойно.",
+      "text_en": "They helped me craft a motivation letter that made admission to a central London university straightforward."
+    },
+    {
+      "name": "Nikolay Saveliev",
+      "place": "Berkshire, UK",
+      "institution": "Stowe School",
+      "text_ru": "Сопровождали поступление в школу-пансион и помогли с бытовыми вопросами на месте.",
+      "text_en": "They guided my boarding school admission and helped with practical matters on the ground."
+    },
+    {
+      "name": "Anna Markova",
+      "place": "Exeter, UK",
+      "institution": "University of Exeter",
+      "text_ru": "Помогли найти подходящий университет за городом с международной средой и поступить туда.",
+      "text_en": "They helped me find and get into a suitable countryside university with an international cohort."
+    },
+    {
+      "name": "Anna Sukhaia",
+      "place": "Somerset, UK",
+      "institution": "Taunton School",
+      "text_ru": "Процесс прошёл спокойно: куратор взял на себя все задачи. Дальше планируем университет.",
+      "text_en": "The process was calm: my mentor handled everything. Next we are planning university."
+    },
+    {
+      "name": "Ekaterina Goncharenko",
+      "place": "Surrey, UK",
+      "institution": "University of Surrey",
+      "text_ru": "Отличается от того, как работают агентства дома, — здесь подход изнутри британской системы.",
+      "text_en": "Different from how agencies work back home — this is an approach from inside the British system."
+    },
+    {
+      "name": "Dmitriy Chernokur",
+      "place": "Leicestershire, UK",
+      "institution": "Loughborough University",
+      "text_ru": "Убедили, что кампус за городом — оптимальный вариант, и продолжают помогать после поступления.",
+      "text_en": "They convinced me the countryside campus was the best option, and they still help after admission."
+    }
+  ]
+}

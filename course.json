@@ -1,0 +1,67 @@
+{
+  "slug": "poland-admissions",
+  "ru": "Самостоятельное поступление в Польшу",
+  "en": "Independent admission to Poland",
+  "lead_ru": "Пошаговый самостоятельный курс для абитуриентов, которые хотят поступить в Польшу без полного индивидуального сопровождения.",
+  "lead_en": "A step-by-step self-guided course for applicants who want to enter a Polish university without full personal support.",
+  "result_ru": "Пошагово подготовить документы, выбрать программу и самостоятельно подать заявки в польские университеты.",
+  "result_en": "Prepare documents step by step, choose a programme and submit applications to Polish universities yourself.",
+  "includes_ru": [
+    "Выбор программы",
+    "Выбор университета",
+    "Проверка требований",
+    "Подготовка документов",
+    "Работа с переводами",
+    "Мотивационное письмо",
+    "Подача заявки",
+    "Контроль дедлайнов",
+    "Коммуникация с университетом",
+    "Действия после получения решения",
+    "Подготовка к переезду",
+    "Чек-листы",
+    "Шаблоны",
+    "Инструкции",
+    "Записи уроков"
+  ],
+  "includes_en": [
+    "Choosing a programme",
+    "Choosing a university",
+    "Checking requirements",
+    "Preparing documents",
+    "Translations",
+    "Motivation letter",
+    "Submitting the application",
+    "Deadline tracking",
+    "Communicating with the university",
+    "After the decision",
+    "Preparing to move",
+    "Checklists",
+    "Templates",
+    "Instructions",
+    "Lesson recordings"
+  ],
+  "fit_ru": [
+    "Самостоятельным абитуриентам",
+    "Семьям с ограниченным бюджетом",
+    "Тем, кому нужна понятная система действий",
+    "Тем, кто уже определился с Польшей"
+  ],
+  "fit_en": [
+    "Independent applicants",
+    "Families on a limited budget",
+    "Those who need a clear system of steps",
+    "Those who have already settled on Poland"
+  ],
+  "nofit_ru": [
+    "Сложным академическим ситуациям",
+    "Срочному поступлению",
+    "Тем, кому нужно полностью делегировать процесс",
+    "Тем, кому нужен индивидуальный подбор и личная коммуникация с университетами"
+  ],
+  "nofit_en": [
+    "Complex academic situations",
+    "Urgent admission",
+    "Those who need to delegate the process entirely",
+    "Those who need bespoke selection and direct contact with universities"
+  ]
+}
