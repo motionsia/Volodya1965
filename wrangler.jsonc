@@ -1,0 +1,16 @@
+{
+  // Настройки публикации сайта на Cloudflare.
+  // Собранные страницы лежат в папке site — её создаёт python3 build.py.
+  "name": "studyvoyage",
+  "compatibility_date": "2026-08-01",
+  "assets": {
+    "directory": "./site/",
+    "not_found_handling": "404-page"
+  }
+
+  // Когда будем подключать приём заявок в Telegram, сюда добавится строка
+  //   "main": "worker.js",
+  // и заработает адрес /api/lead. Сам обработчик уже лежит в worker.js
+  // и functions/api/lead.js. Секреты задаются в панели Cloudflare,
+  // в этот файл они не пишутся.
+}

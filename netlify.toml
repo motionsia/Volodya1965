@@ -1,0 +1,24 @@
+# Настройки для Netlify. Нужны, только если сайт публикуется на Netlify;
+# для GitHub Pages достаточно .github/workflows/deploy.yml.
+
+[build]
+  command = "python3 build.py"
+  publish = "site"
+
+[build.environment]
+  PYTHON_VERSION = "3.12"
+  SV_OUT = "site"
+
+# Заголовки безопасности
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Frame-Options = "SAMEORIGIN"
+
+# Кэш для статики с хешируемыми именами
+[[headers]]
+  for = "/assets/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
